@@ -18,7 +18,7 @@ export const UserList = () => (
 
 
 export const UserShow = () => (
-    <Show title={<TextField source="password"/>}>
+    <Show title={<TextField source="email"/>}>
         <SimpleShowLayout>
             <EmailField source="email" />
             <TextField source="id" />
